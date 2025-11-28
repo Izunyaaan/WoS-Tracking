@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Daily Task Board</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+
+        <h1>Daily Task Board</h1>
+
+        <div id="countdown"></div>
+
+        <div id="add-container">
+            <input id="taskInput" type="text" placeholder="New task..." />
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <div class="columns">
+            <div class="column">
+                <h2>New</h2>
+                <ul id="new"></ul>
+            </div>
+
+            <div class="column">
+                <h2>Started</h2>
+                <ul id="started"></ul>
+            </div>
+
+            <div class="column">
+                <h2>Done</h2>
+                <ul id="done"></ul>
+            </div>
+        </div>
+
+        <h2>History</h2>
+        <ul id="history"></ul>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
